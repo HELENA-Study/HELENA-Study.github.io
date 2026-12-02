@@ -25,6 +25,23 @@ body.page-team { max-width: 63rem; }
 .notice p { margin: .4rem 0; }
 .pages { padding-left: 1.25rem; }
 .pages li { margin-bottom: .4rem; }
+.stages { list-style: none; padding: 0; margin: 1rem 0 0; border-left: 3px solid #dde3ea; }
+.stages li { position: relative; padding: 0 0 1.25rem 1.5rem; }
+.stages li::before {
+  content: "";
+  position: absolute;
+  left: -.5rem;
+  top: .35rem;
+  width: .75rem;
+  height: .75rem;
+  border-radius: 50%;
+  background: #2a6ebb;
+  border: 2px solid #fff;
+}
+.stage-label { font-size: .8rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #2a6ebb; }
+.stages h3 { margin: .1rem 0 .3rem; font-size: 1.05rem; }
+.stages p { margin: 0; }
+.placeholder { color: #777; font-style: italic; }
 
 /* ---------- Team ---------- */
 .core-team {
