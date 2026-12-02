@@ -106,3 +106,13 @@ button.copy {
   border-radius: 4px;
   background: #fff;
 }
+
+/* ---------- Workshops ---------- */
+body.page-workshops { max-width: 54rem; }
+.toc { font-size: .925rem; }
+.workshop { margin-top: 2.5rem; }
+.workshop h2 { margin-bottom: .25rem; border-bottom: 1px solid #e6e9ee; padding-bottom: .2rem; }
+.workshop .meta { color: #555; font-size: .925rem; margin-top: .4rem; }
+.workshop h3 { font-size: 1.05rem; margin: 1.5rem 0 .6rem; }
+.talks { padding-left: 1.25rem; font-size: .925rem; }
+.talks li { margin-bottom: .3rem; }
