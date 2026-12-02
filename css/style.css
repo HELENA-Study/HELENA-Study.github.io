@@ -42,7 +42,6 @@ body.page-team { max-width: 63rem; }
 .stages h3 { margin: .1rem 0 .3rem; font-size: 1.05rem; }
 .stages p { margin: 0; }
 .placeholder { color: #777; font-style: italic; }
-
 /* ---------- Team ---------- */
 .core-team {
   list-style: none;
