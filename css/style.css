@@ -1,0 +1,108 @@
+/* HELENA website – shared stylesheet */
+
+/* ---------- Base ---------- */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  max-width: 47rem;
+  margin: 3rem auto;
+  padding: 0 1.25rem;
+  color: #222;
+}
+a { color: #2a6ebb; }
+footer { margin-top: 3rem; font-size: .875rem; color: #666; }
+
+/* Text column width per page */
+body.page-home { max-width: 47rem; }
+body.page-publications { max-width: 54rem; }
+body.page-team { max-width: 63rem; }
+
+/* ---------- Home ---------- */
+.page-home h1 { line-height: 1.2; margin-bottom: .25rem; }
+.page-home h2 { margin-top: 2rem; font-size: 1.25rem; }
+.subtitle { color: #555; margin-top: 0; }
+.notice { border-left: 4px solid #e0a100; background: #fff8e1; padding: .5rem 1rem; margin: 1.5rem 0; }
+.notice p { margin: .4rem 0; }
+.pages { padding-left: 1.25rem; }
+.pages li { margin-bottom: .4rem; }
+
+/* ---------- Team ---------- */
+.core-team {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 1rem;
+}
+.core-team li { border: 1px solid #dde3ea; border-radius: 6px; padding: .75rem 1rem; }
+.aff { color: #555; font-size: .9rem; }
+.page-team table { border-collapse: collapse; width: 100%; font-size: .925rem; }
+.page-team th,
+.page-team td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid #e6e9ee; vertical-align: top; }
+.page-team th { border-bottom: 2px solid #ccd3db; }
+.page-team th.s,
+.page-team td:nth-child(n+3) { text-align: center; width: 3rem; }
+.page-team tbody tr:hover { background: #f6f8fb; }
+.core { color: #2a6ebb; }
+.collab { color: #888; }
+.legend { font-size: .875rem; color: #555; }
+.orcid {
+  display: inline-block;
+  box-sizing: content-box;
+  width: 1.25em;
+  height: 1.25em;
+  padding-top: .28em;
+  margin-left: .2rem;
+  border-radius: 50%;
+  background: #a6ce39;
+  color: #fff;
+  font-size: .7rem;
+  font-weight: 700;
+  line-height: 1;
+  text-align: center;
+  text-decoration: none;
+  vertical-align: middle;
+}
+
+/* ---------- Publications ---------- */
+.page-publications h2 { margin-top: 2.25rem; border-bottom: 1px solid #e6e9ee; padding-bottom: .2rem; }
+.pubs { list-style: none; padding: 0; margin: 0; }
+.pubs li { margin: 0 0 1.25rem; }
+.pubs span { display: block; }
+.authors { color: #444; font-size: .925rem; }
+.title { font-weight: 600; margin: .1rem 0; }
+.title a { text-decoration: none; }
+.title a:hover { text-decoration: underline; }
+.venue { color: #555; font-size: .925rem; }
+details.more summary { cursor: pointer; color: #2a6ebb; font-size: .85rem; }
+details.more[open] summary { margin-bottom: .2rem; }
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  align-items: baseline;
+  font-size: .85rem;
+  margin-top: .15rem;
+}
+.links a.oa::before { content: "\1F513\FE0E"; margin-right: .25rem; font-size: .8em; }
+details.bib summary { cursor: pointer; color: #2a6ebb; }
+details.bib[open] { flex-basis: 100%; }
+details.bib pre {
+  background: #f6f8fb;
+  border: 1px solid #e6e9ee;
+  border-radius: 4px;
+  padding: .6rem .75rem;
+  margin: .35rem 0 .25rem;
+  font-size: .78rem;
+  line-height: 1.45;
+  overflow-x: auto;
+}
+button.copy {
+  font: inherit;
+  font-size: .8rem;
+  padding: .1rem .6rem;
+  cursor: pointer;
+  border: 1px solid #ccd3db;
+  border-radius: 4px;
+  background: #fff;
+}
